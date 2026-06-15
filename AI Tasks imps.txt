@@ -1,0 +1,90 @@
+Useful files
+
+App entry: app.py
+Admin API: admin_api.py
+Stage 3 writer: confirmed_writer.py
+MCP server: mcp_server.py
+MCP run script: run_mcp_server.py
+README: README.md
+
+
+
+Features added in Stage 3:
+
+MCP-style secure server for approved reservations
+Protected API endpoint to process confirmed reservations (POST /mcp/confirmed-reservations)
+API key authentication using MCP_API_TOKEN (rejects unauthorized requests)
+Dedicated confirmed reservation writer that logs approved bookings in required text format:
+Name | Car Number | Reservation Period | Approval Time
+Idempotent write behavior (same reservation ID is written only once)
+Input sanitization to prevent newline/pipe injection in text records
+Thread-safe file write flow (lock-based)
+Admin API integration with Stage 3:
+approves -> triggers Stage 3 record step
+Remote-first with local fallback:
+if MCP server URL is configured, call MCP server first; if unavailable, write locally
+Health endpoints for service monitoring (/health)
+Stage 3 run script and environment-based configuration (MCP_SERVER_URL, MCP_API_TOKEN, host/port)
+Stage 3 tests covering auth, endpoint behavior, write-once behavior, and sanitization
+
+
+
+
+
+
+After implementation of stage 4:-
+
+
+What I added:
+
+Stage 1 to Stage 4 project title and overview
+Stage 4 in features and architecture
+Updated project structure including:
+src/orchestration.py
+scripts/run_stage4_workflow.py
+tests/test_orchestration.py
+Usage instructions for running Stage 4 workflow from CLI
+Expanded testing section with Stage 4 and Stage 3 regression test commands
+New Stage 4 Orchestration section (nodes, outcomes, coverage)
+Environment variable entry for ADMIN_API_URL
+Stage 4 checklist mapping section aligned to assignment expectations
+I also cleaned section ordering so Stage 1, Stage 2, Stage 3, and Stage 4 checklist mappings are now consistent and readable.
+
+If you want, I can additionally prepare a short submission-ready README answer block (copy-paste text) specifically for your course portal, including a concise “what is implemented per stage” summary and repo link placeholder.
+
+
+
+
+
+Verify in GitLab
+Open your repository.
+Change the branch selector from main to stage-2.
+You should see the Stage 2 files (for example, Output_screenshots/01_vector_db_built.png, etc.).
+For Stage 3 and Stage 4
+
+You can follow the exact same pattern:
+
+Stage 3
+cd "C:\Users\Naveethasr\Desktop\AI tasks stage 3\parking_chatbot"
+
+git init --initial-branch=stage-3
+git remote add origin https://git.epam.com/naveetha_sr/chatbot.git
+git add .
+git commit -m "Stage 3 project"
+git push -u origin stage-3 --force
+Stage 4
+cd "C:\Users\Naveethasr\Desktop\AI tasks stage 4\parking_chatbot"
+
+git init --initial-branch=stage-4
+git remote add origin https://git.epam.com/naveetha_sr/chatbot.git
+git add .
+git commit -m "Stage 4 project"
+git push -u origin stage-4 --force
+
+Before pushing Stage 3 or Stage 4, create the corresponding branches (stage-3, stage-4) in GitLab UI, just as you did for stage-2.
+
+You now have a safe setup:
+
+Stage 1 folder remains untouched locally.
+Stage 2 folder remains untouched locally.
+Each stage can live in its own GitLab branch. ✅

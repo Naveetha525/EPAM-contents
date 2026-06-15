@@ -1,0 +1,48 @@
+[
+  {
+    "reservation_id": "RES-0017",
+    "request_type": "approval",
+    "status": "pending",
+    "queued_at": "2026-06-11T13:53:31.792935",
+    "reservation_snapshot": {
+      "name": "Naveetha",
+      "surname": "SR",
+      "car_number": "TN 53 LK 7873",
+      "vehicle_type": "SUV / Large Vehicle",
+      "start_date": "2026-06-12",
+      "start_time": "09:00",
+      "end_date": "2026-06-13",
+      "end_time": "18:00",
+      "zone": "Zone E - Basement Level 2 (SUV/Large)",
+      "parking_slot": "E-05",
+      "price": 3910,
+      "submitted_at": null,
+      "status": "pending",
+      "id": "RES-0017"
+    },
+    "admin_message": "Human: You are the SmartPark Admin Assistant.\nPrepare a concise reservation review summary for a human administrator.\n\nReservation details:\n- Reservation ID: RES-0017\n- Name: Naveetha\n- Surname: SR\n- Car Number: TN 53 LK 7873\n- Vehicle Type: SUV / Large Vehicle\n- Zone: Zone E - Basement Level 2 (SUV/Large)\n- Parking Slot: E-05\n- Start: 2026-06-12 09:00\n- End: 2026-06-13 18:00\n- Current Status: pending\n\nInstructions for admin:\n- Reply with one of the following decisions:\n  1) APPROVE\n  2) REJECT\n  3) ACCEPT_CANCELLATION (only for cancellation requests)\n- Optionally add a short reason."
+  },
+  {
+    "reservation_id": "RES-0018",
+    "request_type": "approval",
+    "status": "pending",
+    "queued_at": "2026-06-11T13:56:30.641506",
+    "reservation_snapshot": {
+      "name": "John",
+      "surname": "Done",
+      "car_number": "TN 38 VC 3546",
+      "vehicle_type": "Electric Vehicle (EV)",
+      "start_date": "2026-06-12",
+      "start_time": "10:00",
+      "end_date": "2026-06-13",
+      "end_time": "18:00",
+      "zone": "Zone E - Basement Level 2 (SUV/Large)",
+      "parking_slot": "E-05",
+      "price": 3580,
+      "submitted_at": null,
+      "status": "pending",
+      "id": "RES-0018"
+    },
+    "admin_message": "Human: You are the SmartPark Admin Assistant.\nPrepare a concise reservation review summary for a human administrator.\n\nReservation details:\n- Reservation ID: RES-0018\n- Name: John\n- Surname: Done\n- Car Number: TN 38 VC 3546\n- Vehicle Type: Electric Vehicle (EV)\n- Zone: Zone E - Basement Level 2 (SUV/Large)\n- Parking Slot: E-05\n- Start: 2026-06-12 10:00\n- End: 2026-06-13 18:00\n- Current Status: pending\n\nInstructions for admin:\n- Reply with one of the following decisions:\n  1) APPROVE\n  2) REJECT\n  3) ACCEPT_CANCELLATION (only for cancellation requests)\n- Optionally add a short reason."
+  }
+]

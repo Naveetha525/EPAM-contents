@@ -1,0 +1,186 @@
+{
+  "data_classification": {
+    "static": {
+      "description": "Static data stored in vector database (ChromaDB) for semantic search and retrieval",
+      "rationale": "These data points rarely change and benefit from semantic search capabilities"
+    },
+    "dynamic": {
+      "description": "Dynamic data stored in SQL database for real-time updates and transactions",
+      "rationale": "These data points change frequently and require fast, atomic updates"
+    }
+  },
+  "static_data": {
+    "facility_information": {
+      "facility_name": "SmartPark",
+      "description": "Modern automated parking facility located in the heart of the city",
+      "tagline": "Your Intelligent Parking Solution",
+      "features": [
+        "Secure, convenient, and affordable parking for all types of vehicles",
+        "Equipped with 24/7 surveillance cameras and security personnel",
+        "Support for both short-term and long-term reservations"
+      ]
+    },
+    "location": {
+      "address": "123 Central Avenue, Downtown District, City Center - 560001",
+      "landmark": "Opposite to City Mall, near Central Metro Station (Exit Gate 2)",
+      "gps": "12.9716° N, 77.5946° E",
+      "nearby_transit": [
+        "Central Park Metro Station (2-minute walk)",
+        "Bus Routes: 10A, 25B, 42C"
+      ]
+    },
+    "parking_zones": {
+      "Zone A": {
+        "name": "Ground Floor",
+        "description": "Standard vehicles",
+        "capacity": 100,
+        "vehicle_types": ["Standard Vehicle"]
+      },
+      "Zone B": {
+        "name": "First Floor",
+        "description": "Standard vehicles",
+        "capacity": 120,
+        "vehicle_types": ["Standard Vehicle"]
+      },
+      "Zone C": {
+        "name": "Second Floor",
+        "description": "Compact vehicles",
+        "capacity": 80,
+        "vehicle_types": ["Standard Vehicle"]
+      },
+      "Zone D": {
+        "name": "Basement Level 1",
+        "description": "Premium covered spots",
+        "capacity": 100,
+        "vehicle_types": ["Standard Vehicle", "SUV / Large Vehicle"],
+        "premium": true
+      },
+      "Zone E": {
+        "name": "Basement Level 2",
+        "description": "SUV and large vehicles",
+        "capacity": 100,
+        "vehicle_types": ["SUV / Large Vehicle"]
+      }
+    },
+    "pricing_structure": {
+      "hourly_rates": {
+        "Standard Vehicle": 210,
+        "Premium Covered (Zone D)": 330,
+        "SUV/Large Vehicle": 250,
+        "Electric Vehicle (with charging)": 290,
+        "Motorcycle/Two-wheeler": 80,
+        "note": "Rates in INR per hour"
+      },
+      "daily_rates": {
+        "Standard Vehicle": 1250,
+        "Premium Covered": 2080,
+        "SUV/Large Vehicle": 1660,
+        "Motorcycle/Two-wheeler": 660,
+        "note": "Rates in INR for up to 24 hours"
+      },
+      "weekly_rates": {
+        "Standard Vehicle": 6640,
+        "Premium Covered": 11620,
+        "SUV/Large Vehicle": 9130,
+        "note": "Rates in INR for 7 days"
+      },
+      "monthly_subscription": {
+        "Standard Vehicle": 20750,
+        "Premium Covered": 33200,
+        "SUV/Large Vehicle": 26560,
+        "Motorcycle/Two-wheeler": 9960,
+        "note": "Rates in INR per month"
+      }
+    },
+    "discounts": {
+      "senior_citizens": {
+        "percentage": 20,
+        "age": 65,
+        "description": "20% discount on all rates for persons 65 and above"
+      },
+      "disabled_persons": {
+        "percentage": 30,
+        "description": "30% discount on all rates for persons with disabilities"
+      },
+      "early_bird": {
+        "percentage": 15,
+        "time": "before 8 AM on weekdays",
+        "description": "15% discount on early morning parking"
+      },
+      "night_owl": {
+        "percentage": 10,
+        "time": "after 8 PM on weekdays",
+        "description": "10% discount on late night parking"
+      },
+      "monthly_subscriber": {
+        "percentage": 10,
+        "promo_code": "SMART10",
+        "description": "10% off first month with promo code"
+      }
+    },
+    "special_facilities": {
+      "disabled_spaces": {
+        "count": 20,
+        "location": "near elevators on each floor",
+        "accessibility": "designated for persons with disabilities"
+      },
+      "ev_charging_stations": {
+        "count": 30,
+        "distribution": "across all zones",
+        "note": "Electric Vehicle charging available facility-wide"
+      }
+    },
+    "booking_process": {
+      "step_1": "Chat with the SmartPark assistant",
+      "step_2": "Provide personal and vehicle details",
+      "step_3": "Select preferred zone and space type",
+      "step_4": "Review and confirm reservation details",
+      "step_5": "Administrator confirms within 30 minutes",
+      "step_6": "Receive confirmation code via chat"
+    },
+    "cancellation_policy": {
+      "free_cancellation_hours": 2,
+      "description": "Free cancellation up to 2 hours before reserved time"
+    },
+    "required_information_for_booking": [
+      "Full Name (First and Last Name)",
+      "Vehicle Registration/License Plate Number",
+      "Vehicle Type (Standard, SUV, Motorcycle, EV)",
+      "Start Date and Time of Parking",
+      "End Date and Time of Parking",
+      "Preferred Zone (optional)"
+    ]
+  },
+  "dynamic_data": {
+    "description": "Data that changes frequently - should be stored in SQL database",
+    "space_availability": {
+      "Zone A": "Usually 70% available on weekdays, 40% on weekends",
+      "Zone B": "Usually 80% available on weekdays, 50% on weekends",
+      "Zone C": "Usually 90% available on weekdays, 60% on weekends",
+      "Zone D": "60% available (Premium requires advance reservation)",
+      "Zone E": "Usually 85% available on weekdays, 55% on weekends",
+      "note": "Real-time availability should be updated in SQL database"
+    },
+    "working_hours": {
+      "Monday to Friday": "6:00 AM - 11:00 PM",
+      "Saturday": "6:00 AM - 12:00 Midnight",
+      "Sunday": "7:00 AM - 10:00 PM",
+      "Public Holidays": "8:00 AM - 9:00 PM",
+      "Emergency access": "Available 24/7 with prior arrangement",
+      "note": "Subject to change during special events or maintenance"
+    },
+    "reservations": {
+      "description": "All active and historical reservations",
+      "fields": ["id", "name", "surname", "car_number", "vehicle_type", "zone", "parking_slot", "price", "start_date", "start_time", "end_date", "end_time", "submitted_at", "status"]
+    },
+    "admin_decisions": {
+      "description": "Admin approvals, rejections, and modifications",
+      "requires_transaction_support": true
+    }
+  },
+  "storage_implementation": {
+    "static_data_storage": "ChromaDB (Vector Database)",
+    "dynamic_data_storage": "SQLite or PostgreSQL (SQL Database)",
+    "migration_path": "Move dynamic reservation tables to SQL database for better transaction support and scalability"
+  }
+}

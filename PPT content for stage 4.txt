@@ -1,0 +1,103 @@
+Use this 14-slide structure. It is reviewer-friendly and maps directly to the assignment rubric.
+
+Slide 1: Title
+SmartPark Chatbot: End-to-End Parking Reservation Assistant (Stages 1-4)
+Your name, date, repo link
+Tech stack: Python, LangChain, LangGraph, FastAPI, ChromaDB, Streamlit
+Slide 2: Problem Statement and Goals
+Need: parking info + reservation + admin approval + secure recording
+Goal: intelligent chatbot with human-in-the-loop and orchestration
+Stage-wise delivery model (1 to 4)
+Slide 3: Requirements Mapping (One View)
+Table with columns: Requirement, Implemented Component
+RAG, vector DB, guardrails, admin agent, MCP server, LangGraph, tests, CI, load testing
+Mark all as completed
+Slide 4: High-Level Architecture
+Diagram:
+User/Streamlit
+RAG chatbot
+Reservation storage + admin queue
+Admin API
+MCP server
+LangGraph orchestration layer
+Mention service endpoints briefly
+Slide 5: Stage 1 - RAG Chatbot
+Retrieval pipeline: query -> embeddings -> Chroma retrieval -> LLM response
+What info user gets: prices, hours, location, availability guidance
+Screenshot placeholders:
+Chatbot Q&A screen
+RAG response example
+Slide 6: Stage 1 - Guardrails and Evaluation
+Guardrails:
+blocked-topic detection
+harmful-content filter
+PII detection/sanitization
+Evaluation:
+Precision@K, Recall@K, latency
+Screenshot:
+evaluation report snippet
+Slide 7: Stage 2 - Human-in-the-Loop Agent
+Second agent role: admin review message and decision parsing
+Queue + admin channel flow
+Admin decisions: approve/reject/accept cancellation
+Screenshot:
+Admin requests and decision response
+Slide 8: Stage 3 - MCP Processing
+Secure endpoint for confirmed reservations
+Required write format:
+Name | Car Number | Reservation Period | Approval Time
+Security and reliability:
+API token validation
+fallback writer path
+idempotent dedup index
+Screenshot:
+confirmed reservation file entry
+Slide 9: Stage 4 - LangGraph Orchestration
+Graph nodes:
+user_interaction
+admin_approval
+data_recording
+error
+Conditional routing logic
+Screenshot:
+stage4 CLI workflow output or graph image
+Slide 10: End-to-End Workflow Demo
+User reserves slot in UI
+Request escalated to admin
+Admin approves
+MCP/file recording done
+Final status visible
+Use one timeline graphic with arrows
+Slide 11: Testing Strategy
+Unit + integration coverage by module
+Highlight Stage 4 tests and Stage 3 regression tests
+Mention pytest execution status
+Screenshot:
+terminal test pass summary
+Slide 12: Load Testing Results
+Components tested:
+chatbot light path
+admin API health
+MCP recording endpoint
+Show metrics table:
+success rate, avg latency, p95, max
+Source: docs/reports/load_test_report.md
+Slide 13: CI/CD and Code Quality
+GitHub Actions pipeline:
+test job
+lint job
+Why it matters: prevents regressions across stages
+Screenshot:
+CI pipeline pass
+Slide 14: Conclusion and Future Work
+Delivered: full Stage 1-4 pipeline
+Strengths: modular, secure, test-backed, documented
+Future improvements:
+migrate dynamic data fully to SQL
+richer admin channels (email/messenger)
+production deployment + monitoring
+If you want, I can also give you a ready-to-paste speaker script (1-2 minutes per slide).
+
+Created 6 todos
+
+GPT-5.3-Codex • 3.5 credits

@@ -1,0 +1,13 @@
+{"config":{"azblob.account.key":"<acoount_key>",
+"azblob.account.name":"stdevcentralindiaxkh4",
+"azblob.container.name":"data","bootstrap.servers":"kafka:9071",
+"connector.class":"io.confluent.connect.azure.blob.storage.AzureBlobStorageSourceConnector",
+"format.class":"io.confluent.connect.azure.blob.storage.format.avro.AvroFormat",
+"tasks.max":"2",
+"topics":"expedia",
+"topics.dir":"m12kafkastreams/topics",
+"transforms": "MaskDate",
+"transforms.MaskDate.type": "org.apache.kafka.connect.transforms.MaskField$Value",
+"transforms.MaskDate.fields": "date_time",
+"transforms.MaskDate.replacement": "0000-00-00 00:00:00"},
+"name":"expedia"}

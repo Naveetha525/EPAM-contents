@@ -1,0 +1,1 @@
+to create 7 more connecters related to elastic search  -  docker compose exec ksqldb-server bash -c '/scripts/ksql-tables-to-grafana.sh'

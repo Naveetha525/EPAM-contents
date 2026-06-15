@@ -1,0 +1,16 @@
+[
+  {
+    "reservation_id": "RES-0006",
+    "decision": "approve",
+    "target_status": "confirmed",
+    "reason": "approve slot available",
+    "reviewed_at": "2026-06-04T10:54:02.174238"
+  },
+  {
+    "reservation_id": "RES-0006",
+    "decision": "approve",
+    "target_status": "confirmed",
+    "reason": "approve slot available",
+    "reviewed_at": "2026-06-04T10:59:51.052356"
+  }
+]

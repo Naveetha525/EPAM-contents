@@ -1,0 +1,155 @@
+PARKING SPACE INFORMATION
+=========================
+
+GENERAL INFORMATION
+-------------------
+Welcome to SmartPark - Your Intelligent Parking Solution!
+SmartPark is a modern automated parking facility located in the heart of the city.
+We offer secure, convenient, and affordable parking for all types of vehicles.
+Our facility is equipped with 24/7 surveillance cameras and security personnel.
+We accept both short-term and long-term reservations.
+
+LOCATION
+--------
+Address: 123 Central Avenue, Downtown District, City Center - 560001
+Landmark: Opposite to City Mall, near Central Metro Station (Exit Gate 2)
+GPS Coordinates: 12.9716° N, 77.5946° E
+Nearest Metro: Central Park Metro Station (2-minute walk)
+Bus Routes: 10A, 25B, 42C stop right in front of the facility
+
+WORKING HOURS
+-------------
+Monday to Friday: 6:00 AM - 11:00 PM
+Saturday: 6:00 AM - 12:00 Midnight
+Sunday: 7:00 AM - 10:00 PM
+Public Holidays: 8:00 AM - 9:00 PM
+Emergency access for reserved spots: Available 24/7 with prior arrangement
+
+PARKING SPACE AVAILABILITY
+---------------------------
+Total Capacity: 500 parking spaces
+Available Zones:
+- Zone A (Ground Floor): 100 spaces - Standard vehicles
+- Zone B (First Floor): 120 spaces - Standard vehicles  
+- Zone C (Second Floor): 80 spaces - Compact vehicles
+- Zone D (Basement Level 1): 100 spaces - Premium covered spots
+- Zone E (Basement Level 2): 100 spaces - SUV and large vehicles
+
+Current Availability (updated regularly):
+- Zone A: Usually 70% available on weekdays, 40% on weekends
+- Zone B: Usually 80% available on weekdays, 50% on weekends  
+- Zone C: Usually 90% available on weekdays, 60% on weekends
+- Zone D (Premium): Requires advance reservation, 60% available
+- Zone E: Usually 85% available on weekdays, 55% on weekends
+
+Disabled/Handicap Spaces: 20 designated spaces near elevators on each floor
+Electric Vehicle (EV) Charging: 30 EV charging stations across all zones
+
+PRICING
+-------
+Hourly Rates:
+- Standard Vehicle (Zone A, B, C): INR 210 per hour
+- Premium Covered (Zone D): INR 330 per hour
+- SUV/Large Vehicle (Zone E): INR 250 per hour
+- Electric Vehicle (with charging): INR 290 per hour (includes charging)
+- Motorcycle/Two-wheeler: INR 80 per hour
+
+Daily Rates (up to 24 hours):
+- Standard Vehicle: INR 1250 per day
+- Premium Covered: INR 2080 per day
+- SUV/Large Vehicle: INR 1660 per day
+- Motorcycle/Two-wheeler: INR 660 per day
+
+Weekly Rates (7 days):
+- Standard Vehicle: INR 6640 per week
+- Premium Covered: INR 11620 per week
+- SUV/Large Vehicle: INR 9130 per week
+
+Monthly Subscription:
+- Standard Vehicle: INR 20750 per month
+- Premium Covered: INR 33200 per month
+- SUV/Large Vehicle: INR 26560 per month
+- Motorcycle/Two-wheeler: INR 9960 per month
+
+Special Discounts:
+- Senior Citizens (65+): 20% discount on all rates
+- Persons with Disabilities: 30% discount on all rates
+- Early Bird Parking (before 8 AM weekdays): 15% discount
+- Night Owl Parking (after 8 PM weekdays): 10% discount
+- Monthly subscribers: First month 10% off with promo code SMART10
+
+RESERVATION PROCESS
+--------------------
+How to Reserve a Parking Space:
+1. Chat with our SmartPark assistant (that's me!)
+2. Provide your details: Full name, vehicle registration number, and desired reservation period
+3. Select your preferred zone and space type
+4. Review and confirm your reservation details
+5. An administrator will confirm your reservation within 30 minutes
+6. You'll receive a confirmation code via the chat
+
+Required Information for Reservation:
+- Full Name (First and Last Name)
+- Vehicle Registration/License Plate Number
+- Vehicle Type (Standard, SUV, Motorcycle, EV)
+- Start Date and Time of Parking
+- End Date and Time of Parking
+- Preferred Zone (optional - we'll assign best available)
+
+Cancellation Policy:
+- Free cancellation up to 2 hours before the reserved time
+- 50% refund for cancellations within 2 hours of start time
+- No refund for no-shows
+
+FACILITIES AND AMENITIES
+-------------------------
+- 24/7 CCTV surveillance
+- Security personnel on duty
+- Covered parking in all zones
+- EV charging stations (30 units)
+- Elevator access to all floors
+- Wheelchair accessible ramps
+- Clean restrooms on each floor
+- Valet parking service available
+- Car wash service available (pre-booking required)
+- Waiting lounge on ground floor
+- Free Wi-Fi in waiting areas
+- Contactless payment (cards, UPI, digital wallets)
+- Cash payment also accepted
+
+CONTACT INFORMATION
+-------------------
+Phone: +1-800-SMARTPARK (1-800-762-7872)
+Email: info@smartpark.com
+Emergency: +1-800-911-PARK
+Website: www.smartpark.com
+WhatsApp Support: +1-234-567-8900
+
+SAFETY AND SECURITY
+--------------------
+- All vehicles are parked at owner's risk
+- We are not liable for theft of items left inside vehicles
+- Valuables should not be left in vehicles
+- Speed limit inside the facility: 10 km/h
+- No overnight parking without prior reservation
+- Fire safety equipment installed throughout
+
+FREQUENTLY ASKED QUESTIONS
+----------------------------
+Q: Can I extend my parking duration?
+A: Yes, you can extend your reservation through the chatbot or by calling our helpline.
+
+Q: What if I'm late to pick up my vehicle?
+A: Additional charges apply for overtime. Contact us in advance to avoid penalties.
+
+Q: Is there a grace period?
+A: Yes, there's a 15-minute grace period before overtime charges kick in.
+
+Q: Do you accept monthly passes?
+A: Yes, we offer monthly subscription plans with dedicated parking spots.
+
+Q: Can I park a trailer or oversized vehicle?
+A: Please contact us directly at +1-800-SMARTPARK for oversized vehicle arrangements.
+
+Q: Is 24/7 access available?
+A: 24/7 access is available for monthly subscribers and pre-booked reservations.

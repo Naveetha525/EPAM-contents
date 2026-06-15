@@ -1,0 +1,30 @@
+[
+  {
+    "reservation_id": "RES-0006",
+    "decision": "approve",
+    "target_status": "confirmed",
+    "reason": "approve slot available",
+    "reviewed_at": "2026-06-04T10:54:02.174238"
+  },
+  {
+    "reservation_id": "RES-0006",
+    "decision": "approve",
+    "target_status": "confirmed",
+    "reason": "approve slot available",
+    "reviewed_at": "2026-06-04T10:59:51.052356"
+  },
+  {
+    "reservation_id": "RES-0007",
+    "decision": "approve",
+    "target_status": "confirmed",
+    "reason": "approve slot available",
+    "reviewed_at": "2026-06-05T13:46:21.394142"
+  },
+  {
+    "reservation_id": "RES-0001",
+    "decision": "approve",
+    "target_status": "confirmed",
+    "reason": "approve Slot available",
+    "reviewed_at": "2026-06-10T14:59:27.716210"
+  }
+]

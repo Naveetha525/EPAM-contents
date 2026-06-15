@@ -1,0 +1,15 @@
+id,name,surname,car_number,vehicle_type,zone,parking_slot,price,start_date,start_time,end_date,end_time,submitted_at,status,cancelled_by,cancellation_fee,cancellation_fee_reason
+RES-0001,John Doe,,ABC 1234,Standard Vehicle,Zone A - Ground Floor (Standard),,,2026-06-01,09:00,2026-06-01,18:00,2026-05-25T12:03:25.869957,confirmed,,,
+RES-0002,John Doe,,ABC 1234,Standard Vehicle,Zone A - Ground Floor (Standard),,,2026-06-01,09:00,2026-06-01,18:00,2026-05-25T15:13:17.447019,confirmed,,,
+RES-0003,Test User,,TN 89 NM 9087,SUV / Large Vehicle,Zone E - Basement Level 2 (SUV/Large),,,2026-05-27,09:00,2026-05-28,18:00,,rejected,,,
+RES-0004,User AI,,TN 89 NM 9000,Standard Vehicle,Zone A - Ground Floor (Standard),,,2026-05-25,20:30,2026-05-25,23:30,,cancelled,user,0.0,No fee applied (price unavailable).
+RES-0005,John Doe,,ABC 1234,Motorcycle / Two-Wheeler,Zone C - Second Floor (Compact),C-02,,2026-05-27,09:00,2026-05-27,18:00,,confirmed,,,
+RES-0006,John Doe,,ABC 1234,Standard Vehicle,Zone A - Ground Floor (Standard),A-01,,2026-06-01,09:00,2026-06-01,18:00,2026-05-27T10:02:15.031847,confirmed,,,
+RES-0007,Sample user,,AP 34 TE 4562,Motorcycle / Two-Wheeler,Zone C - Second Floor (Compact),C-01,,2026-05-27,09:00,2026-05-27,18:00,,cancelled,,,
+RES-0008,Demo user,,AP 09 TE 4569,Motorcycle / Two-Wheeler,Zone C - Second Floor (Compact),C-03,,2026-05-27,09:00,2026-05-27,18:00,,confirmed,,,
+RES-0009,Naveetha SR,,TN 36 CC 0987,Electric Vehicle (EV),Zone B - First Floor (Standard),B-01,,2026-05-28,09:00,2026-05-29,18:00,,confirmed,,,
+RES-0010,Khavishkha KM,,TN 89 UI 6293,SUV / Large Vehicle,Zone E - Basement Level 2 (SUV/Large),E-01,,2026-05-30,09:00,2026-05-31,02:30,,cancellation_accepted_by_admin,,,
+RES-0011,Shanmathi SR,,KA 78 UL 7809,Motorcycle / Two-Wheeler,Zone E - Basement Level 2 (SUV/Large),E-02,,2026-05-31,09:00,2026-06-18,18:00,,confirmed,,,
+RES-0012,Raavi Niharika,,AP 09 KI 3408,Electric Vehicle (EV),Zone E - Basement Level 2 (SUV/Large),E-03,,2026-05-31,09:00,2026-06-18,18:00,,cancellation_accepted_by_admin,,,
+RES-0013,Arun Prakash,,TN 89 IK 5674,Motorcycle / Two-Wheeler,Zone C - Second Floor (Compact),C-03,,2026-05-30,09:00,2026-05-31,18:00,,cancellation_accepted_by_admin,,,
+RES-0014,Test,user,BR 34 TH 4578,Motorcycle / Two-Wheeler,Zone D - Basement Level 1 (Premium Covered),D-03,3630,2026-06-08,09:00,2026-06-09,18:00,,confirmed,,,

@@ -1,0 +1,8 @@
+id,name,surname,car_number,vehicle_type,zone,parking_slot,price,start_date,start_time,end_date,end_time,submitted_at,status
+RES-0001,John Doe,,ABC 1234,Standard Vehicle,Zone A - Ground Floor (Standard),,,2026-06-01,09:00,2026-06-01,18:00,2026-05-25T12:03:25.869957,confirmed
+RES-0002,John Doe,,ABC 1234,Standard Vehicle,Zone A - Ground Floor (Standard),,,2026-06-01,09:00,2026-06-01,18:00,2026-05-25T15:13:17.447019,confirmed
+RES-0003,Test User,,TN 89 NM 9087,SUV / Large Vehicle,Zone E - Basement Level 2 (SUV/Large),,,2026-05-27,09:00,2026-05-28,18:00,,pending
+RES-0004,User AI,,TN 89 NM 9000,Standard Vehicle,Zone A - Ground Floor (Standard),,,2026-05-25,20:30,2026-05-25,23:30,,pending
+RES-0005,John Doe,,ABC 1234,Motorcycle / Two-Wheeler,Zone C - Second Floor (Compact),C-02,,2026-05-27,09:00,2026-05-27,18:00,,confirmed
+RES-0006,Naveetha,RK,KL 38 NR 0005,Standard Vehicle,Zone C - Second Floor (Compact),C-05,2500,2026-06-05,09:00,2026-06-07,09:00,,confirmed
+RES-0007,Naveetha,SR,TN 90 YL 3467,Electric Vehicle (EV),Zone A - Ground Floor (Standard),A-03,1740,2026-06-05,12:00,2026-06-05,18:00,,confirmed

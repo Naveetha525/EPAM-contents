@@ -1,0 +1,4 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+pygeohash>=1.2.0
+geohash2>=1.1
